@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mengenal Bursa Efek Indonesia (BEI)</title>
+  <!-- Menghubungkan font minimalis dari Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Menghubungkan file CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 1. NAVIGASI ATAS -->
+  <header class="navbar">
+    <div class="container nav-wrapper">
+      <a href="#beranda" class="logo">BEI<span>.edukasi</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#apa-itu-bei">Apa itu BEI?</a>
+        <a href="#fakta-menarik">Fakta Menarik</a>
+        <a href="#kuis">Kuis Singkat</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 2. BAGIAN PEMBUKA (HERO) -->
+  <section id="beranda" class="hero">
+    <div class="container grid-2">
+      <div class="hero-text">
+        <span class="badge">Edukasi Pasar Modal</span>
+        <h1>Memahami Bursa Efek Indonesia Secara Sederhana.</h1>
+        <p>
+          Tempat bertemunya perusahaan yang butuh modal berkembang dengan masyarakat yang ingin berinvestasi secara resmi, transparan, dan diawasi negara.
+        </p>
+        <div class="hero-actions">
+          <a href="#apa-itu-bei" class="btn btn-primary">Mulai Pelajari</a>
+          <a href="#fakta-menarik" class="btn btn-outline">Lihat Fakta Unik</a>
+        </div>
+      </div>
+
+      <!-- SLOT GAMBAR PNG 1 -->
+      <div class="image-frame">
+        <img
+          src="img/hero-bei.png"
+          alt="Ilustrasi Bursa Efek Indonesia"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div class="png-placeholder">
+          <strong>Slot Foto PNG 1</strong>
+          <span>Simpan gambarmu sebagai: <code>img/hero-bei.png</code></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. BAGIAN PENJELASAN: APA ITU BEI? -->
+  <section id="apa-itu-bei" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Konsep Dasar</span>
+        <h2>Apa Itu Bursa Efek Indonesia?</h2>
+        <p>Bayangkan sebuah "mal" resmi. Bedanya, barang yang diperjualbelikan di sini bukan baju, melainkan kepemilikan perusahaan (saham).</p>
+      </div>
+
+      <div class="grid-2 align-center">
+        <!-- SLOT GAMBAR PNG 2 -->
+        <div class="image-frame">
+          <img
+            src="img/konsep-bei.png"
+            alt="Cara Kerja Bursa Efek Indonesia"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="png-placeholder">
+            <strong>Slot Foto PNG 2</strong>
+            <span>Simpan gambarmu sebagai: <code>img/konsep-bei.png</code></span>
+          </div>
+        </div>
+
+        <div class="info-list">
+          <div class="info-card">
+            <h3>1. Emiten (Perusahaan)</h3>
+            <p>Perusahaan yang menjual sebagian kepemilikannya ke publik agar mendapat dana segar untuk ekspansi bisnis.</p>
+          </div>
+          <div class="info-card">
+            <h3>2. Investor (Masyarakat)</h3>
+            <p>Siapa saja yang membeli saham perusahaan tersebut untuk mendapatkan keuntungan dari dividen maupun kenaikan harga.</p>
+          </div>
+          <div class="info-card">
+            <h3>3. BEI sebagai Penyelenggara</h3>
+            <p>Lembaga yang menyediakan sistem perdagangan agar transaksi berjalan adil, cepat, dan diawasi oleh OJK.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. BAGIAN INTERAKTIF: FAKTA MENARIK BEI -->
+  <section id="fakta-menarik" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Tahukah Kamu?</span>
+        <h2>Hal Menarik Tentang BEI</h2>
+        <p>Klik salah satu tombol di bawah ini untuk membaca fakta lengkapnya.</p>
+      </div>
+
+      <!-- Tombol Filter Interaktif (Dikontrol oleh JavaScript) -->
+      <div class="fact-tabs" id="factTabs">
+        <button class="tab-btn active" data-fact="0">Modal Rp100 Ribuan</button>
+        <button class="tab-btn" data-fact="1">Ada Sejak 1912</button>
+        <button class="tab-btn" data-fact="2">Apa Itu IHSG?</button>
+        <button class="tab-btn" data-fact="3">Jam Kerja Khusus</button>
+      </div>
+
+      <div class="fact-display grid-2 align-center">
+        <div class="fact-content">
+          <span class="badge" id="factBadge">Fakta #1</span>
+          <h3 id="factTitle">Bisa Mulai Beli Saham dari Rp100 Ribuan</h3>
+          <p id="factDesc">
+            Dulu orang mengira investasi saham butuh puluhan juta rupiah. Sekarang, pembelian minimal di BEI adalah 1 lot (100 lembar saham). Banyak saham perusahaan besar yang harga 1 lot-nya di bawah Rp100.000.
+          </p>
+          <div class="fact-note" id="factNote">
+            Intinya: Pelajar dan mahasiswa pun sudah bisa belajar berinvestasi secara legal.
+          </div>
+        </div>
+
+        <!-- SLOT GAMBAR PNG 3 -->
+        <div class="image-frame">
+          <img
+            src="img/fakta-ihsg.png"
+            alt="Ilustrasi Fakta Pasar Modal"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="png-placeholder">
+            <strong>Slot Foto PNG 3</strong>
+            <span>Simpan gambarmu sebagai: <code>img/fakta-ihsg.png</code></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. BAGIAN KUIS INTERAKTIF -->
+  <section id="kuis" class="section section-alt">
+    <div class="container grid-2 align-center">
+      <!-- SLOT GAMBAR PNG 4 -->
+      <div class="image-frame">
+        <img
+          src="img/mulai-investasi.png"
+          alt="Ilustrasi Investor Muda"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div class="png-placeholder">
+          <strong>Slot Foto PNG 4</strong>
+          <span>Simpan gambarmu sebagai: <code>img/mulai-investasi.png</code></span>
+        </div>
+      </div>
+
+      <div class="quiz-box">
+        <span class="section-tag">Uji Pemahaman</span>
+        <h2>Kuis Singkat BEI</h2>
+        <div id="quizContainer">
+          <!-- Isi kuis akan dimunculkan otomatis oleh JavaScript -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>Dibuat untuk edukasi pengenalan Bursa Efek Indonesia (BEI) &bull; Desain Minimalis</p>
+    </div>
+  </footer>
+
+  <!-- Menghubungkan file JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
